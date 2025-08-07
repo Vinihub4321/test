@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Elementos Multimídia e Formulários</title>
+        <style>
+            body {
+                front-family: Arial,sans-serif;
+                background-color:black
+                padding: 20px;
+                color: #333;
+            }
+            h1 {
+                color:#0056b3;
+            }
+            img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+            video {
+                width: 100%;
+                border-radius: 10px;
+                margin-bottom: 20px;
+            }
+            a {
+                color: #0088cc;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            form{
+                background-color:#fff;
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                max-width: 400px;
+            }
+            label,input,textarea {
+                display: block;
+                margin-bottom: 10px;
+                width: 100%;
+            }
+            input,textarea {
+                padding: 8px;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+            }
+            button {
+                background-color: #0056b3;
+                color: white;
+                padding: 10px;
+                border:none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #004494;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Explorando HTML:Imagens, Videos, Links e Formulários</h1>
+<p> Veja abaixo a imagem</p>
+<img src="https://placekitten.com/600/300&quot; alt="Gatinho fofo">
+
+<<p>Agora um vídeo incorporado:</p>
+<video controls>
+  <source src="https://www.w3schools.com/html/mov_bbb.mp4&quot; type="video/mp4">
+  Seu navegador não suporta vídeos.
+</video>
+
+    <p>Visite nosso site para mais exemplos: <a href="https://www.w3schools.com&quot; target="_blank">W3Schools</a></p>
+
+    <h2>Formulário de Contato</h2>
+    <form action="#" method="post">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+      
+
+      <label for="email">Email</label>
+      <input type="email"id="email" name="email" required>
+      
+      < <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+ 
+      <button type="submit">Enviar</button>
+    </form>
+    
+</body>
+</html>
